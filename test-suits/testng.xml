@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite parallel="tests" name="Suite">
+<listeners>
+<listener class-name="udayacademy.TestComponents.Listeners"/>
+</listeners>
+  <test thread-count="5" name="SubmitOrder">
+    <classes>
+      <class name="udayacademy.SeleniumFrameworkDesign1.SubmitOrderTest"/>    
+    </classes>
+  </test> <!-- Test -->
+  <test thread-count="5" name="ErrorValidation">
+    <classes>      
+      <class name="udayacademy.SeleniumFrameworkDesign1.ErrorValidation"/>      
+    </classes>
+  </test> <!-- Test -->
+
+  
+</suite> <!-- Suite -->
