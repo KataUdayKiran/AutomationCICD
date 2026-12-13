@@ -20,6 +20,8 @@ import udayacademy.pageClass.ProductCatalogue;
 public class StandAloneTest1 {
 	
 	public static void main(String [] args) throws InterruptedException {
+
+//Testing github use webhook to trigger jenkins
 		
 		WebDriver driver = new ChromeDriver();
 		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(5));
